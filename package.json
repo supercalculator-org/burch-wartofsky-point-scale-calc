@@ -1,0 +1,21 @@
+{
+  "name": "0-to-65-points-one-bwps-scale-four-parameter-sets-a-point-spread",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "0 to 65 Points: One BWPS Scale, Four Parameter Sets, a 65-Point Spread — reproducible calculators & Insights report",
+  "license": "MIT",
+  "author": "TRANSCEND DATA LLC",
+  "scripts": {
+    "run": "node src/run_all.js",
+    "test": "node src/run_all.js"
+  },
+  "keywords": [
+    "Health & Clinical",
+    "HC-04",
+    "trend",
+    "calculator",
+    "insights",
+    "open-data"
+  ]
+}

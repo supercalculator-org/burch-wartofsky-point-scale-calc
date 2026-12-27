@@ -1,0 +1,342 @@
+{
+  "$schema_note": "SuperCalculator stateless MCP config example. Endpoint and API key are placeholders — fill before use.",
+  "mcpServers": {
+    "supercalculator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@supercalculator/mcp-server@latest"
+      ],
+      "env": {
+        "SUPERCALC_DOMAIN": "www.supercalculator.top",
+        "SUPERCALC_GATEWAY": "rapidapi",
+        "SUPERCALC_API_KEY": "<GET_FROM_RAPIDAPI_OR_SMITHERY>"
+      }
+    }
+  },
+  "stateless_http_endpoint": "https://REPLACE-WITH-YOUR-MCP-ENDPOINT/mcp",
+  "endpoint_is_placeholder": true,
+  "transport": "stateless-json-rpc",
+  "zero_retention": true,
+  "article": {
+    "id": "TRD-02460",
+    "key": "bwps-thyrotoxicosis-age-weight-4-cases-0-to-65-points",
+    "kind": "trend",
+    "domain": "HC",
+    "sub_category": "HC-04",
+    "report_url": "https://www.supercalculator.top/insights/bwps-thyrotoxicosis-age-weight-4-cases-0-to-65-points"
+  },
+  "response_fields": [
+    "result",
+    "scientific_basis",
+    "audit_summary",
+    "audit_trail",
+    "report_url",
+    "citation",
+    "warnings",
+    "quota_remaining"
+  ],
+  "tools": [
+    {
+      "name": "calc_hc_2120_burch_wartofsky_point_scale_bwps_thyrotoxicosis_",
+      "name_source": "generated from id + slug",
+      "calculator_id": "HC-2120",
+      "slug": "burch-wartofsky-point-scale-bwps-thyrotoxicosis--hc-2120",
+      "site_url": "https://www.supercalculator.top/calc/burch-wartofsky-point-scale-bwps-thyrotoxicosis--hc-2120",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "temperature_c": {
+            "type": "number",
+            "description": "temperature_c (°C)",
+            "default": 37
+          },
+          "temperature_c_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F"
+            ],
+            "default": "°C"
+          },
+          "heart_rate": {
+            "type": "number",
+            "description": "heart_rate (bpm)",
+            "default": 80
+          },
+          "heart_rate_unit": {
+            "type": "string",
+            "enum": [
+              "bpm"
+            ],
+            "default": "bpm"
+          },
+          "atrial_fibrillation": {
+            "type": "string",
+            "description": "atrial_fibrillation (-)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "heart_failure": {
+            "type": "string",
+            "description": "heart_failure (-)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          },
+          "mental_status": {
+            "type": "string",
+            "description": "mental_status (-)",
+            "enum": [
+              "alert",
+              "agitation",
+              "lethargy"
+            ],
+            "default": "alert"
+          },
+          "precipitant_stress": {
+            "type": "string",
+            "description": "precipitant_stress (-)",
+            "enum": [
+              0,
+              1
+            ],
+            "default": 0
+          }
+        },
+        "required": [
+          "temperature_c",
+          "heart_rate",
+          "atrial_fibrillation",
+          "heart_failure",
+          "mental_status",
+          "precipitant_stress"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "bwps_score": {
+            "type": "number",
+            "description": "bwps_score (points)"
+          }
+        }
+      },
+      "source": "src/burch-wartofsky-point-scale-bwps-thyrotoxicosis--hc-2120.js"
+    },
+    {
+      "name": "calc_hc_3224_f3_lab_05_055_hc_3224",
+      "name_source": "generated from id + slug",
+      "calculator_id": "HC-3224",
+      "slug": "f3-lab-05-055--hc-3224",
+      "site_url": "https://www.supercalculator.top/calc/f3-lab-05-055--hc-3224",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "sodium": {
+            "type": "number",
+            "description": "sodium (mmol/L)",
+            "default": 140
+          },
+          "sodium_unit": {
+            "type": "string",
+            "enum": [
+              "mmol/L"
+            ],
+            "default": "mmol/L"
+          },
+          "chloride": {
+            "type": "number",
+            "description": "chloride (mmol/L)",
+            "default": 104
+          },
+          "chloride_unit": {
+            "type": "string",
+            "enum": [
+              "mmol/L"
+            ],
+            "default": "mmol/L"
+          },
+          "bicarbonate": {
+            "type": "number",
+            "description": "bicarbonate (mmol/L)",
+            "default": 24
+          },
+          "bicarbonate_unit": {
+            "type": "string",
+            "enum": [
+              "mmol/L"
+            ],
+            "default": "mmol/L"
+          },
+          "albumin": {
+            "type": "number",
+            "description": "albumin (g/L)",
+            "default": 40
+          },
+          "albumin_unit": {
+            "type": "string",
+            "enum": [
+              "g/L",
+              "g/dL"
+            ],
+            "default": "g/L"
+          },
+          "phosphate": {
+            "type": "number",
+            "description": "phosphate (mmol/L)",
+            "default": 1.1
+          },
+          "phosphate_unit": {
+            "type": "string",
+            "enum": [
+              "mmol/L",
+              "mg/dL"
+            ],
+            "default": "mmol/L"
+          },
+          "patient_temperature": {
+            "type": "number",
+            "description": "patient_temperature (°C)",
+            "default": 37
+          },
+          "patient_temperature_unit": {
+            "type": "string",
+            "enum": [
+              "°C",
+              "°F"
+            ],
+            "default": "°C"
+          },
+          "ph": {
+            "type": "number",
+            "description": "ph (1)",
+            "default": 7.4
+          },
+          "ph_unit": {
+            "type": "string",
+            "enum": [
+              "1"
+            ],
+            "default": "1"
+          },
+          "paco2": {
+            "type": "number",
+            "description": "paco2 (mmHg)",
+            "default": 40
+          },
+          "paco2_unit": {
+            "type": "string",
+            "enum": [
+              "mmHg",
+              "kPa"
+            ],
+            "default": "mmHg"
+          },
+          "pao2": {
+            "type": "number",
+            "description": "pao2 (mmHg)",
+            "default": 90
+          },
+          "pao2_unit": {
+            "type": "string",
+            "enum": [
+              "mmHg",
+              "kPa"
+            ],
+            "default": "mmHg"
+          },
+          "fio2": {
+            "type": "number",
+            "description": "fio2 (1)",
+            "default": 0.21
+          },
+          "fio2_unit": {
+            "type": "string",
+            "enum": [
+              "1"
+            ],
+            "default": "1"
+          },
+          "lactate": {
+            "type": "number",
+            "description": "lactate (mmol/L)",
+            "default": 1
+          },
+          "lactate_unit": {
+            "type": "string",
+            "enum": [
+              "mmol/L",
+              "mg/dL"
+            ],
+            "default": "mmol/L"
+          }
+        },
+        "required": [
+          "sodium",
+          "chloride",
+          "bicarbonate",
+          "albumin",
+          "phosphate",
+          "patient_temperature",
+          "ph",
+          "paco2",
+          "pao2",
+          "fio2",
+          "lactate"
+        ]
+      },
+      "output_schema": {
+        "type": "object",
+        "properties": {
+          "anion_gap_corrected": {
+            "type": "number",
+            "description": "anion_gap_corrected (mmol/L)"
+          },
+          "anion_gap_raw": {
+            "type": "number",
+            "description": "anion_gap_raw (mmol/L)"
+          },
+          "anion_gap_albumin": {
+            "type": "number",
+            "description": "anion_gap_albumin (mmol/L)"
+          },
+          "anion_gap_phosphate": {
+            "type": "number",
+            "description": "anion_gap_phosphate (mmol/L)"
+          },
+          "temperature_correction_factor": {
+            "type": "number",
+            "description": "temperature_correction_factor (1)"
+          },
+          "delta_ratio": {
+            "type": "number",
+            "description": "delta_ratio (1)"
+          },
+          "ph_corrected": {
+            "type": "number",
+            "description": "ph_corrected (1)"
+          },
+          "paco2_corrected": {
+            "type": "number",
+            "description": "paco2_corrected (mmHg)"
+          },
+          "pao2_corrected": {
+            "type": "number",
+            "description": "pao2_corrected (mmHg)"
+          },
+          "pf_ratio": {
+            "type": "number",
+            "description": "pf_ratio (mmHg)"
+          }
+        }
+      },
+      "source": "src/f3-lab-05-055--hc-3224.js"
+    }
+  ]
+}

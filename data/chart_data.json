@@ -1,0 +1,21 @@
+{
+  "article_id": "TRD-02460",
+  "article_key": "bwps-thyrotoxicosis-age-weight-4-cases-0-to-65-points",
+  "title_en": "0 to 65 Points: One BWPS Scale, Four Parameter Sets, a 65-Point Spread",
+  "source_report": "https://www.supercalculator.top/insights/bwps-thyrotoxicosis-age-weight-4-cases-0-to-65-points",
+  "chart_type": "bar",
+  "unit": "points",
+  "labels": [
+    "Low age / low weight",
+    "Median adult",
+    "Older / higher weight",
+    "Extreme boundary"
+  ],
+  "values": [
+    0,
+    30,
+    50,
+    65
+  ],
+  "highlight_index": 3
+}
